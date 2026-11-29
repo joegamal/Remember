@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\CourseController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -9,5 +10,7 @@ Route::get('/user', function (Request $request) {
 
 
 Route::get('/', function (Request $request) {
-    return "zeroooooo";
+    return json_encode($request);
 });
+
+Route::get('/control', [CourseController::class, 'index']);
