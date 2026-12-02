@@ -10,7 +10,7 @@ Route::get('/user', function (Request $request) {
 
 
 Route::get('/', function (Request $request) {
-    return json_encode($request);
+    return json_encode($request->fullUrl());
 });
 
 Route::get('/control', [CourseController::class, 'index']);
